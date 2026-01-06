@@ -1,0 +1,312 @@
+:root {
+    /* Agency Palette */
+    --c-strategy: #2ECC71;
+    /* Recycling Green */
+    --c-media: #5B6BF9;
+    /* Royal Blue per screenshot */
+    --c-social: #FDD835;
+    /* Mustard/Golden Yellow */
+    --c-production: #F48FB1;
+    /* Pastel Pink */
+
+    --bg-white: #FFFFFF;
+    --text-black: #1A1A1A;
+    --text-grey: #666666;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-white);
+    color: var(--text-black);
+    font-family: 'Outfit', sans-serif;
+    /* Geometric Sans */
+    line-height: 1.4;
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+.logo,
+.nav-links a {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    text-transform: lowercase;
+    /* Agency style: lowercase headers */
+}
+
+/* Logo Outline Utilities */
+.logo-outline {
+    -webkit-text-stroke: 1.5px #000;
+    /* paint-order: stroke fill; */
+    /* Optional for cleaner stroke */
+}
+
+.logo-outer-stroke {
+    -webkit-text-stroke: 4px #000;
+    paint-order: stroke fill;
+}
+
+h1 {
+    font-size: 5rem;
+    line-height: 0.9;
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.2rem;
+    color: var(--text-black);
+    font-weight: 300;
+}
+
+/* Layout Utilities */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 4rem;
+}
+
+section {
+    padding: 8rem 0;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* Nav */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 4rem;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.nav-links a {
+    color: var(--text-black);
+    text-decoration: none;
+    margin-left: 3rem;
+    font-size: 1.2rem;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.6;
+}
+
+/* Hero */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.hero-text {
+    max-width: 80%;
+}
+
+.hero-sub {
+    font-size: 1.8rem;
+    max-width: 600px;
+    margin-top: 2rem;
+    color: var(--text-grey);
+}
+
+/* Blob Shapes & Cards */
+.blob-card {
+    position: relative;
+    padding: 2rem;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.blob {
+    width: 300px;
+    height: 300px;
+    margin-bottom: 2rem;
+    transition: transform 0.5s ease;
+}
+
+.blob:hover {
+    transform: scale(1.05) rotate(5deg);
+}
+
+/* Specific Shapes matching the screenshot */
+.shape-strategy {
+    background-color: var(--c-strategy);
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    /* Clover-ish */
+}
+
+.shape-media {
+    background-color: var(--c-media);
+    border-radius: 50% 50% 20% 80% / 25% 80% 20% 75%;
+    /* Stacked/Wobbly */
+}
+
+.shape-social {
+    background-color: var(--c-social);
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    /* Wavy cylinder */
+}
+
+.shape-production {
+    background-color: var(--c-production);
+    border-radius: 50%;
+    /* Perfect circle */
+}
+
+/* Content Layouts similar to site */
+.service-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8rem;
+}
+
+.service-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.service-content {
+    flex: 1;
+    padding-top: 2rem;
+}
+
+.service-meta {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    color: var(--text-grey);
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.arrow-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-black);
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+.arrow-link span {
+    margin-right: 10px;
+    font-size: 1.5rem;
+}
+
+/* Brand Identity Section */
+.identity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.color-card {
+    height: 250px;
+    border-radius: 20px;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+    font-weight: 500;
+    color: white;
+    /* Text inside color blobs usually needs contrast, or black if light */
+    cursor: pointer;
+}
+
+.color-card span {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+    color: black;
+}
+
+/* Footer */
+footer {
+    padding: 4rem;
+    border-top: 1px solid #eee;
+    margin-top: 4rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.footer-col h4 {
+    margin-bottom: 1rem;
+}
+
+.contact-link {
+    font-size: 2rem;
+    text-decoration: none;
+    color: black;
+    border-bottom: 1px solid black;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 2rem;
+    }
+
+    h1 {
+        font-size: 3rem;
+    }
+
+    .service-row {
+        flex-direction: column;
+        margin-bottom: 4rem;
+    }
+
+    .service-visual {
+        margin-bottom: 2rem;
+        width: 100%;
+    }
+
+    nav {
+        padding: 2rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .identity-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
